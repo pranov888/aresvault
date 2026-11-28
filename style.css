@@ -494,7 +494,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
-  flex-shrink: 0;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .format-badge-row {
@@ -502,6 +503,7 @@ body {
   align-items: center;
   gap: 0.5rem;
   white-space: nowrap;
+  min-width: 0;
 }
 
 .badge-tag {
@@ -516,12 +518,19 @@ body {
   font-weight: 600;
   color: var(--status-emerald);
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .credential-actions {
   display: flex;
   align-items: center;
   gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.archetype-counter-badge {
+  font-variant-numeric: tabular-nums;
 }
 
 .format-stepper-control {
